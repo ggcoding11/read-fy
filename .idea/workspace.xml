@@ -4,7 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68fea6bf-59bb-4962-9767-8876e610b612" name="Changes" comment="" />
+    <list default="true" id="68fea6bf-59bb-4962-9767-8876e610b612" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/doNotAskNotifications.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/RestClientConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/models/Livro.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/read-fy-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/read-fy-api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/ReadFyApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/ReadFyApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/controllers/LivroController.java" beforeDir="false" afterPath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/controllers/LivroController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/read-fy-api/src/main/java/com/example/read_fy/models/Product.java" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,61 +42,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.002137292385275" />
-      <entry key="MS500" value="1.2924010128627865" />
-      <entry key="S2" value="1.8086717686229117" />
-      <entry key="S5" value="2.5264506255472448" />
-      <entry key="S10" value="3.5262284605651857" />
-      <entry key="S30" value="6.370691743634691" />
-      <entry key="S60" value="9.529032981192055" />
-      <entry key="M2" value="13.329448409683812" />
-      <entry key="M5" value="20.37881913153198" />
-      <entry key="M10" value="28.87554472788028" />
-      <entry key="M15" value="35.98561171264634" />
-      <entry key="M30" value="53.94681474049476" />
-      <entry key="H1" value="81.74071993881975" />
-      <entry key="H2" value="112.81244159177467" />
-      <entry key="H4" value="137.50716749738586" />
-      <entry key="D1" value="165.40533214430556" />
-      <entry key="W1" value="171.03460286172208" />
+      <entry key="MS100" value="2.4477733484882956E-63" />
+      <entry key="MS500" value="3.007455588180542E-13" />
+      <entry key="S2" value="8.865337982180992E-4" />
+      <entry key="S5" value="0.10128273508038298" />
+      <entry key="S10" value="0.6263780971566383" />
+      <entry key="S30" value="3.818160862145633" />
+      <entry key="S60" value="8.3819796813615" />
+      <entry key="M2" value="14.62665581549915" />
+      <entry key="M5" value="26.29292078636926" />
+      <entry key="M10" value="42.075044185770686" />
+      <entry key="M15" value="56.06283932116134" />
+      <entry key="M30" value="88.16546202268246" />
+      <entry key="H1" value="129.76733261863032" />
+      <entry key="H2" value="174.00470756211885" />
+      <entry key="H4" value="209.67490062639186" />
+      <entry key="D1" value="251.04086028076634" />
+      <entry key="W1" value="259.53769249988517" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.694641359708235E-42" />
-      <entry key="MS500" value="4.424004502867942E-9" />
-      <entry key="S2" value="0.008156543474119605" />
-      <entry key="S5" value="0.15351210324976386" />
-      <entry key="S10" value="0.539712402353014" />
-      <entry key="S30" value="2.5480733936827784" />
-      <entry key="S60" value="5.071040339211118" />
-      <entry key="M2" value="8.289357359324791" />
-      <entry key="M5" value="13.664386181918493" />
-      <entry key="M10" value="19.27861443280893" />
-      <entry key="M15" value="23.42038009792127" />
-      <entry key="M30" value="32.35586515467176" />
-      <entry key="H1" value="44.41831726923668" />
-      <entry key="H2" value="57.20912222234219" />
-      <entry key="H4" value="67.18977211458568" />
-      <entry key="D1" value="78.36782303174942" />
-      <entry key="W1" value="80.61487224960845" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000005902487" />
+      <entry key="S5" value="1.0002065637014084" />
+      <entry key="S10" value="1.016166540264955" />
+      <entry key="S30" value="1.415071892237219" />
+      <entry key="S60" value="2.0704310129278256" />
+      <entry key="M2" value="2.8783777398607846" />
+      <entry key="M5" value="5.118160359239735" />
+      <entry key="M10" value="11.01056244422163" />
+      <entry key="M15" value="17.506774324406518" />
+      <entry key="M30" value="33.328632112614216" />
+      <entry key="H1" value="53.04939818253758" />
+      <entry key="H2" value="72.8325228145804" />
+      <entry key="H4" value="88.26428663100972" />
+      <entry key="D1" value="105.81462699309029" />
+      <entry key="W1" value="109.38627840425949" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0023876341468835704" />
-      <entry key="MS500" value="0.4426925911936961" />
-      <entry key="S2" value="1.4099664411100479" />
-      <entry key="S5" value="2.373922449360875" />
-      <entry key="S10" value="3.7991854048536107" />
-      <entry key="S30" value="8.727072585506745" />
-      <entry key="S60" value="14.448160089566038" />
-      <entry key="M2" value="21.507851934098287" />
-      <entry key="M5" value="33.972901430066784" />
-      <entry key="M10" value="48.1035356137885" />
-      <entry key="M15" value="59.363416123699174" />
-      <entry key="M30" value="86.2703192725175" />
-      <entry key="H1" value="126.13459536470482" />
-      <entry key="H2" value="170.0048272911747" />
-      <entry key="H4" value="204.6867937418821" />
-      <entry key="D1" value="243.77113112746807" />
-      <entry key="W1" value="251.64917638181487" />
+      <entry key="MS100" value="0.009036626436760056" />
+      <entry key="MS500" value="0.3901227400870008" />
+      <entry key="S2" value="0.7910765248484832" />
+      <entry key="S5" value="1.006502049004051" />
+      <entry key="S10" value="1.5788315712729555" />
+      <entry key="S30" value="5.157114815399591" />
+      <entry key="S60" value="10.36842603960396" />
+      <entry key="M2" value="17.430431726574742" />
+      <entry key="M5" value="31.349572451244413" />
+      <entry key="M10" value="53.029367340504216" />
+      <entry key="M15" value="73.51658517017087" />
+      <entry key="M30" value="121.44935093495931" />
+      <entry key="H1" value="182.78238045319242" />
+      <entry key="H2" value="246.81369154448495" />
+      <entry key="H4" value="297.92486004238515" />
+      <entry key="D1" value="356.8526062441293" />
+      <entry key="W1" value="368.9235448761774" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -97,27 +108,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.ApiApplication.executor": "Run",
-    "Spring Boot.ReadFyApplication.executor": "Run",
-    "git-widget-placeholder": "develop",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ApiApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ReadFyApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.read_fy.api.repositories" />
@@ -134,6 +146,7 @@
       </method>
     </configuration>
     <configuration name="ReadFyApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ACTIVE_PROFILES" value="dev" />
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="api" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.read_fy.ReadFyApplication" />
@@ -141,6 +154,10 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Spring Boot.ApiApplication" />
+      <item itemvalue="Spring Boot.ReadFyApplication" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -158,7 +175,9 @@
       <option name="presentableId" value="Default" />
       <updated>1794587968527</updated>
       <workItem from="1794587971959" duration="1211000" />
-      <workItem from="1794926378677" duration="4964000" />
+      <workItem from="1794926378677" duration="5170000" />
+      <workItem from="1795008960127" duration="1469000" />
+      <workItem from="1795010861578" duration="1502000" />
     </task>
     <servers />
   </component>
