@@ -1,4 +1,4 @@
-import { Controller, Get } from '@nestjs/common';
+import { BadRequestException, Controller, Get, Param } from '@nestjs/common';
 import { AppService } from './app.service.js';
 import { HttpClient } from '@nestjs/http-client';
 
@@ -9,12 +9,14 @@ export class AppController {
     private readonly http: HttpClient,
   ) {}
 
-  @Get()
-  async getHello(): Promise<string> {
-    const { data } = await this.http.get('/works/OL45804W.json');
+  @Get(':id')
+  async findById(@Param('id') id: string): Promise<any> {
+    const response: any = await this.http.get(`/works/${id}.json`);
 
-    console.log(data);
+    if (response.status != 200) {
+      throw new BadRequestException('A api externa deu um erro!');
+    }
 
-    return this.appService.getHello();
+    return response.data;
   }
 }
