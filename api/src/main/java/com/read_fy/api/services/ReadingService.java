@@ -8,18 +8,20 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class LivroService {
+public class ReadingService {
     @Autowired
     UserRepository userRepository;
 
-    public void iniciarLeitura(Long userId, String livroId) {
+    public void create(Long userId, String bookId) {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado!"));
 
-        List<String> listaLivros = user.getLivros();
+        List<String> bookList = user.getReadings();
 
-        listaLivros.add(livroId);
+        bookList.add(bookId);
 
-        user.setLivros(listaLivros);
+        user.setBooks(bookList);
+
+        userRepository.save(user);
     }
 }
