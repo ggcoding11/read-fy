@@ -1,5 +1,6 @@
 package com.read_fy.api.services;
 
+import com.read_fy.api.models.Reading;
 import com.read_fy.api.models.User;
 import com.read_fy.api.repositories.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -16,9 +17,9 @@ public class ReadingService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado!"));
 
-        List<String> bookList = user.getReadings();
+        List<Reading> readings = user.getReadings();
 
-        bookList.add(bookId);
+        r.add(bookId);
 
         user.setBooks(bookList);
 

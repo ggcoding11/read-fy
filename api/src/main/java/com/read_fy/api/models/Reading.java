@@ -1,7 +1,6 @@
 package com.read_fy.api.models;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -12,9 +11,16 @@ import lombok.Setter;
 @NoArgsConstructor
 @Table(name = "readings")
 public class Reading {
-    private Long userId;
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
     private String bookId;
     private Long lastPageRead;
     private String genre;
     private Long totalTimeRead;
+
+    @ManyToOne(optional = false)
+    @JoinColumn(name = "user_id", nullable = false)
+    private User user;
 }

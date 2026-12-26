@@ -26,5 +26,6 @@ public class User {
     private String username;
     private String password;
 
+    @OneToMany(mappedBy = "user")
     private List<Reading> readings;
 }
