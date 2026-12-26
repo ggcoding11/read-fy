@@ -17,11 +17,15 @@ public class ReadingService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado!"));
 
-        List<Reading> readings = user.getReadings();
+        Reading reading = new Reading();
 
-        r.add(bookId);
+        reading.setBookId(bookId);
+        reading.setUser(user);
+        reading.setLastPageRead(0);
+        reading.setTotalTimeRead(0);
+        reading.setGenre("Nenhum");
 
-        user.setBooks(bookList);
+        user.getReadings().add(reading);
 
         userRepository.save(user);
     }

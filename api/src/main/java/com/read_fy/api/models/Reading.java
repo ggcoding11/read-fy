@@ -1,5 +1,6 @@
 package com.read_fy.api.models;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -16,11 +17,12 @@ public class Reading {
     private Long id;
 
     private String bookId;
-    private Long lastPageRead;
+    private Integer lastPageRead;
     private String genre;
-    private Long totalTimeRead;
+    private Integer totalTimeRead;
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "user_id", nullable = false)
+    @JsonBackReference
     private User user;
 }
