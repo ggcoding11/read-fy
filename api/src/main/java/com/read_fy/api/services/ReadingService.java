@@ -16,7 +16,7 @@ public class ReadingService {
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado!"));
 
         Reading reading = new Reading(
-                bookId, 0, 0, user
+                bookId, 0, 0.0, user
         );
 
         user.getReadings().add(reading);

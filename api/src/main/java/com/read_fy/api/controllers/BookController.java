@@ -1,36 +1,25 @@
 package com.read_fy.api.controllers;
 
-import com.read_fy.api.response_objects.works.Work;
-import com.read_fy.api.response_objects.search.SearchResult;
+import com.read_fy.api.dtos.BookResponseDTO;
+import com.read_fy.api.mapping.search.SearchResult;
+import com.read_fy.api.services.BookService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.client.RestClient;
-
-import static org.springframework.http.MediaType.APPLICATION_JSON;
 
 @RestController
 @RequestMapping("/books")
 public class BookController {
-    RestClient restClient = RestClient.create();
+    @Autowired
+    private BookService bookService;
 
     @GetMapping
     public ResponseEntity<SearchResult> find(@RequestParam String title) {
-        SearchResult searchResult = restClient.get()
-                .uri("https://openlibrary.org/search.json?title={title}", title)
-                .accept(APPLICATION_JSON)
-                .retrieve()
-                .body(SearchResult.class);
-        return ResponseEntity.ok(searchResult);
+        return ResponseEntity.ok(bookService.find(title));
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<Work> findById(@PathVariable String id) {
-        Work work = restClient.get()
-                .uri("https://openlibrary.org/works/{id}.json", id)
-                .accept(APPLICATION_JSON)
-                .retrieve()
-                .body(Work.class);
-
-        return ResponseEntity.ok(work);
+    public ResponseEntity<BookResponseDTO> findById(@PathVariable String id) {
+        return ResponseEntity.ok(bookService.findById(id));
     }
 }

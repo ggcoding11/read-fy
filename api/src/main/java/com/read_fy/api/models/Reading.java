@@ -12,10 +12,10 @@ import lombok.Setter;
 @NoArgsConstructor
 @Table(name = "readings")
 public class Reading {
-    public Reading(String bookId, Integer lastPageRead, Integer totalTimeRead, User user) {
+    public Reading(String bookId, Integer lastPageRead, Double totalMinutesRead, User user) {
         this.bookId = bookId;
         this.lastPageRead = lastPageRead;
-        this.totalTimeRead = totalTimeRead;
+        this.totalMinutesRead = totalMinutesRead;
         this.user = user;
     }
 
@@ -25,7 +25,7 @@ public class Reading {
 
     private String bookId;
     private Integer lastPageRead;
-    private Integer totalTimeRead;
+    private Double totalMinutesRead;
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "user_id", nullable = false)
