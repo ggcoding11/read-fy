@@ -6,8 +6,6 @@ import com.read_fy.api.repositories.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
-
 @Service
 public class ReadingService {
     @Autowired
@@ -17,13 +15,9 @@ public class ReadingService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado!"));
 
-        Reading reading = new Reading();
-
-        reading.setBookId(bookId);
-        reading.setUser(user);
-        reading.setLastPageRead(0);
-        reading.setTotalTimeRead(0);
-        reading.setGenre("Nenhum");
+        Reading reading = new Reading(
+                bookId, 0, 0, user
+        );
 
         user.getReadings().add(reading);
 

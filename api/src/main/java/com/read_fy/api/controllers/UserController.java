@@ -24,4 +24,11 @@ public class UserController {
     public ResponseEntity<User> create(@RequestBody UserCreateDTO dto) {
         return ResponseEntity.ok(userService.create(dto));
     }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<?> delete(@PathVariable Long id) {
+        userService.delete(id);
+
+        return ResponseEntity.ok("Usuário deletado com sucesso!");
+    }
 }

@@ -12,13 +12,19 @@ import lombok.Setter;
 @NoArgsConstructor
 @Table(name = "readings")
 public class Reading {
+    public Reading(String bookId, Integer lastPageRead, Integer totalTimeRead, User user) {
+        this.bookId = bookId;
+        this.lastPageRead = lastPageRead;
+        this.totalTimeRead = totalTimeRead;
+        this.user = user;
+    }
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private String bookId;
     private Integer lastPageRead;
-    private String genre;
     private Integer totalTimeRead;
 
     @ManyToOne(optional = false)

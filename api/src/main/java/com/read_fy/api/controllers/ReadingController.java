@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.client.RestClient;
 
 @RestController
-@RequestMapping("/books")
+@RequestMapping("/readings")
 public class ReadingController {
     @Autowired
     private ReadingService readingService;
