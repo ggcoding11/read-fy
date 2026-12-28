@@ -40,17 +40,17 @@ public class BookService {
                 .body(Work.class);
 
          return new BookResponseDTO(
-                 work.title(),
+                 work.getTitle(),
                  getAllAuthors(work),
-                 work.description(),
+                 work.getDescription(),
                  getAllGenres(work),
-                 work.covers().get(0)
+                 work.getCovers().get(0)
          );
     }
 
 
     public List<Author> getAllAuthors(Work work) {
-        return work.authors().stream().map(workAuthor -> {
+        return work.getAuthors().stream().map(workAuthor -> {
             String key = workAuthor.author().key();
 
             return authorService.findById(key.substring(9));
@@ -58,7 +58,7 @@ public class BookService {
     }
 
     public List<Genre> getAllGenres(Work work) {
-        return work.genres().stream().map(workGenre -> {
+        return work.getGenres().stream().map(workGenre -> {
             String key = workGenre.key();
 
             return genreService.findById(key.substring(6));
