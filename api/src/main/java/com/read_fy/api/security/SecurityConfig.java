@@ -27,7 +27,9 @@ public class SecurityConfig {
                 .httpBasic(httpBasic -> {})
                 .authorizeHttpRequests(
                         auth -> auth
-                                .requestMatchers(HttpMethod.POST,"/auth/login", "/auth/register").permitAll()
+                                .requestMatchers(HttpMethod.POST,"/auth/login").permitAll()
+                                .requestMatchers(HttpMethod.POST,"/auth/register").permitAll()
+                                .requestMatchers("/users").hasRole("ADMIN")
                                 .anyRequest().authenticated()
                 );
 

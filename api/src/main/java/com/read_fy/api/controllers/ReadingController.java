@@ -11,8 +11,11 @@ import org.springframework.web.client.RestClient;
 @RestController
 @RequestMapping("/readings")
 public class ReadingController {
-    @Autowired
-    private ReadingService readingService;
+    private final ReadingService readingService;
+
+    public ReadingController(ReadingService readingService) {
+        this.readingService = readingService;
+    }
 
     @PostMapping
     public ResponseEntity<String> create(
